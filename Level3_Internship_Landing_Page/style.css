@@ -1,0 +1,262 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+}
+
+.hero{
+    min-height: 88vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background:
+    linear-gradient(
+        rgba(15,23,42,0.75),
+        rgba(37,99,235,0.75)
+    ),
+    url("https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600");
+
+    background-size:cover;
+    background-position:center;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-bottom:30px;
+}
+
+.hero .btn{
+    margin:10px;
+}
+
+.benefits{
+    background:#f8f9fa;
+}
+
+.benefit-card{
+    background:white;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.benefit-card:hover{
+    transform:translateY(-10px);
+}
+
+.skill {
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 50px;
+    margin: 10px;
+    display: inline-block;
+    font-weight: 600;
+    font-size: 16px;
+    box-shadow: 0 5px 15px rgba(37,99,235,0.3);
+    transition: all 0.3s ease;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(37,99,235,0.4);
+}
+
+.skills-section{
+    padding:80px 20px;
+    background:#ffffff;
+}
+
+.skills-section h2{
+    margin-bottom:40px;
+    font-weight:700;
+}
+
+.contact-section{
+    background:#eef4ff;
+    padding:60px 20px;
+    text-align:center;
+}
+
+.contact-section h2{
+    font-size:48px;
+    margin-bottom:40px;
+    color:#0f172a;
+    font-weight:700;
+}
+
+.contact-info{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.contact-info div{
+    background:white;
+    padding:18px 25px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.contact-info div:hover{
+    transform:translateY(-5px);
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    padding:30px 20px;
+    text-align:center;
+}
+
+footer p{
+    margin-bottom:10px;
+}
+
+.footer-links{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.footer-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.footer-links a:hover{
+    color:#60a5fa;
+}
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+}
+
+.stat-card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-8px);
+}
+
+.card{
+    transition:all .3s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.btn-primary{
+    background:white;
+    color:#2563eb;
+    padding:15px 35px;
+    border-radius:50px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-primary:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.btn-secondary{
+    border:2px solid white;
+    color:white;
+    padding:15px 35px;
+    border-radius:50px;
+    margin-left:15px;
+}
+.logo h2{
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 5px;
+}
+
+.logo small{
+    color:#cbd5e1;
+    font-size:0.8rem;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+nav{
+    background:#0f172a;
+    box-shadow:0 2px 15px rgba(0,0,0,0.15);
+}
+.btn{
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding: 15px 50px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#93c5fd;
+}
+
+.nav-links{
+    background:none;
+}
+
+.badge{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 20px;
+    background:rgba(255,255,255,0.15);
+    border-radius:50px;
+    color:white;
+}
